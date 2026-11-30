@@ -1,6 +1,6 @@
 # ⚡ Portfolio
 
-A sleek, responsive, and modern personal portfolio website built using HTML, CSS, and Bootstrap 5. This portfolio showcases my skills, experience, projects, and web development journey through a clean and user-friendly interface.
+A sleek, responsive, and modern personal portfolio website built using HTML5, CSS3, and Bootstrap 5. This portfolio showcases my skills, experience, projects, and web development journey through a clean and user-friendly interface.
 
 ---
 
